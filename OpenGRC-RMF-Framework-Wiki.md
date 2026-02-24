@@ -46,7 +46,7 @@ Open-source governance promotes:
 ## Repository
 
 Main repository:
-https://github.com/janjalanand-cmyk/OPENGRCRMF/
+https://github.com/anandjanjal/OPENGRCRMF
 
 ---
 
